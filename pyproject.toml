@@ -1,0 +1,11 @@
+[project]
+name = "plamo-translate-deepl-eval"
+version = "0.1.0"
+description = "検証（PoC）：PLaMo 3 Translate と DeepL の翻訳の比較"
+requires-python = ">=3.11"
+dependencies = [
+    "huggingface-hub>=2.4.0",
+    "mlx-lm>=0.32.2",
+    "numba>=0.68.1",
+    "transformers",
+]

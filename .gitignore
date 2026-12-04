@@ -1,0 +1,6 @@
+.venv/
+__pycache__/
+cache/
+results/
+data/items.jsonl
+data/glossary.json
